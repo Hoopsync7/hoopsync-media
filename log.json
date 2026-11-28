@@ -602,6 +602,44 @@
    "file": "videos/2026-11-27/luka_3000_pace.mp4",
    "metricool_id": 444880717,
    "sources": "landofbasketball.com 2026-27 season leaders, fetched 2026-11-27"
+  },
+  {
+   "date": "2026-11-28",
+   "status": "scheduled",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "clip": null,
+   "hosting": "github raw (Hoopsync7/hoopsync-media)",
+   "id": "v33",
+   "format": "quiz (animated plays)",
+   "title": "You got 3 seconds. Shoot, drive or pass?",
+   "scheduled": "2026-11-28T17:30:00-05:00",
+   "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, countdown ticks, impact + ding on each reveal; no voice; -14.6 LUFS",
+   "file": "videos/2026-11-28/shoot_drive_or_pass.mp4",
+   "metricool_id": 445838123,
+   "sources": null
+  },
+  {
+   "date": "2026-11-28",
+   "status": "scheduled",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "clip": null,
+   "hosting": "github raw (Hoopsync7/hoopsync-media)",
+   "id": "v34",
+   "format": "trending / comeback stat breakdown",
+   "title": "Down 20. Spurs still won.",
+   "scheduled": "2026-11-28T18:00:00-05:00",
+   "sound": "original synthesized beat (numpy), 128 BPM, drop on deficit flip, impacts on 'down 16' pill, 19-after-half pill, 1-for-13, final score; no voice; -14.7 LUFS",
+   "file": "videos/2026-11-28/spurs_down_20.mp4",
+   "metricool_id": 445838144,
+   "sources": "nerdsports.com Spurs-Lakers recap (Nov 27 2026) + San Antonio Express-News via Yahoo Sports (Nov 28 2026), fetched Nov 28; landofbasketball.com refused fetch (robots.txt)"
   }
  ]
 }
