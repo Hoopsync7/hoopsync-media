@@ -1,645 +1,683 @@
 {
- "made": [
-  {
-   "date": "2026-11-12",
-   "id": "v01",
-   "format": "quiz",
-   "title": "What level hooper are you?",
-   "status": "waiting for approval"
-  },
-  {
-   "date": "2026-11-12",
-   "id": "v02",
-   "format": "what-if",
-   "title": "Luka is a top-25 scorer at halftime",
-   "status": "waiting for approval",
-   "note": "Stats through Luka's first 10 games (NBA.com, Nov 11). Post by Nov 14 or numbers go stale."
-  },
-  {
-   "date": "2026-11-13",
-   "id": "v03",
-   "format": "trending",
-   "title": "52 points and zero turnovers",
-   "status": "not posted",
-   "note": "GitHub not linked, so no public URL for Metricool. Post by Nov 14.",
-   "sources": [
-    "https://www.espn.com/nba/story/_/id/50468039/cade-cunningham-ausar-thompson-power-pistons-wizards",
-    "https://sports.yahoo.com/articles/cade-cunningham-makes-nba-history-130330294.html"
-   ]
-  },
-  {
-   "date": "2026-11-13",
-   "id": "v04",
-   "format": "drill",
-   "title": "The in-and-out (no carry)",
-   "status": "not posted",
-   "note": "GitHub not linked, so no public URL for Metricool. Evergreen.",
-   "sources": []
-  },
-  {
-   "date": "2026-11-14",
-   "id": "v05",
-   "format": "quiz",
-   "title": "Hooper this or that",
-   "status": "scheduled",
-   "scheduled": "2026-11-14T21:45:00-05:00",
-   "platforms": [
-    "tiktok"
-   ],
-   "reason": "hosted via Google Drive link; repo push still blocked",
-   "sources": []
-  },
-  {
-   "date": "2026-11-14",
-   "id": "v06",
-   "format": "what-if",
-   "title": "The Spurs opened 18-0",
-   "status": "scheduled",
-   "scheduled": "2026-11-14T21:15:00-05:00",
-   "platforms": [
-    "tiktok"
-   ],
-   "reason": "hosted via Google Drive link; repo push still blocked",
-   "sources": [
-    "https://www.espn.com/nba/story/_/id/50478136/victor-wembanyama-spurs-rout-warriors-11th-straight-win"
-   ]
-  },
-  {
-   "date": "2026-11-15",
-   "id": "v07",
-   "format": "trending",
-   "title": "4 starters out. Cavs still won.",
-   "status": "scheduled",
-   "scheduled": "2026-11-15T18:00:00-05:00",
-   "platforms": [
-    "tiktok"
-   ],
-   "reason": "hosted via Google Drive link; repo push blocked",
-   "sources": [
-    "https://www.espn.com/nba/story/_/id/50485303/cavaliers-starting-five-vs-mavs-flight-delay"
-   ]
-  },
-  {
-   "date": "2026-11-15",
-   "id": "v08",
-   "format": "drill",
-   "title": "The Euro step in 3 steps",
-   "status": "not posted",
-   "scheduled": null,
-   "platforms": [],
-   "reason": "no public link: repo push blocked and Drive public sharing was not allowed this run. Evergreen.",
-   "sources": []
-  },
-  {
-   "date": "2026-11-16",
-   "id": "v09",
-   "format": "quiz",
-   "title": "Where's the right pass?",
-   "status": "not posted",
-   "scheduled": null,
-   "planned": "2026-11-16T17:30:00-05:00",
-   "platforms": [],
-   "targets": [
-    "tiktok",
-    "instagram"
-   ],
-   "clip": null,
-   "sound": "narration (kokoro am_michael, 1.1x), no music: music/ folder missing",
-   "length_s": 23.7,
-   "reason": "not posted: no public link. Repo push blocked (Hoopsync7/hoopsync-media not authorized for this session) and Drive 'anyone with link' sharing was denied; Metricool cannot read a private Drive file. Video saved to Drive (private) and sent in chat.",
-   "sources": []
-  },
-  {
-   "date": "2026-11-16",
-   "id": "v10",
-   "format": "what-if / stat race",
-   "title": "60 blocks. 2nd place: 31.",
-   "status": "not posted",
-   "scheduled": null,
-   "planned": "2026-11-16T18:00:00-05:00",
-   "platforms": [],
-   "targets": [
-    "tiktok",
-    "instagram"
-   ],
-   "clip": null,
-   "sound": "narration (kokoro am_michael, 1.1x), no music: music/ folder missing",
-   "length_s": 20.6,
-   "reason": "not posted: no public link. Repo push blocked (Hoopsync7/hoopsync-media not authorized for this session) and Drive 'anyone with link' sharing was denied; Metricool cannot read a private Drive file. Video saved to Drive (private) and sent in chat.",
-   "note": "Stats as of Nov 16, 2026. Post by Nov 18 or numbers go stale.",
-   "sources": [
-    "https://fantasydata.com/nba/leaders/player/blocks",
-    "https://www.landofbasketball.com/nba_players_season_stats/2027/victor_wembanyama.htm",
-    "https://www.landofbasketball.com/nba_daily_summary/20261115.htm"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "id": "v11",
-   "format": "drill",
-   "title": "Your guide hand is ruining your shot",
-   "status": "not posted",
-   "scheduled": null,
-   "planned": "2026-11-17T17:30:00-05:00",
-   "platforms": [],
-   "targets": [
-    "tiktok",
-    "instagram"
-   ],
-   "clip": null,
-   "sound": "original synthesized beat (numpy), 120 BPM, drop at payoff; no voice; -14 LUFS",
-   "length_s": 21.5,
-   "reason": "not posted: Hoopsync7/hoopsync-media is not in this session's authorized repos (push 403), so no public URL for Metricool. Sent in chat.",
-   "sources": []
-  },
-  {
-   "date": "2026-11-17",
-   "id": "v12",
-   "format": "trending",
-   "title": "Rookie just hit 7 threes",
-   "status": "not posted",
-   "scheduled": null,
-   "planned": "2026-11-17T18:00:00-05:00",
-   "platforms": [],
-   "targets": [
-    "tiktok",
-    "instagram"
-   ],
-   "clip": null,
-   "sound": "original synthesized beat (numpy), 128 BPM, drop at payoff; no voice; -14 LUFS",
-   "length_s": 18.5,
-   "reason": "not posted: Hoopsync7/hoopsync-media is not in this session's authorized repos (push 403), so no public URL for Metricool. Sent in chat.",
-   "note": "Stats as of Nov 17, 2026 (Nov 16 game). Post by Nov 19 or it goes stale.",
-   "sources": [
-    "https://www.landofbasketball.com/nba_daily_summary/20261116.htm",
-    "https://www.landofbasketball.com/nba_players_season_stats/2027/cameron_boozer_full.htm"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "status": "not posted",
-   "scheduled": null,
-   "platforms": [],
-   "targets": [
-    "tiktok",
-    "instagram"
-   ],
-   "clip": null,
-   "reason": "not posted: Hoopsync7/hoopsync-media is not in this session's authorized repos (push 403), so no public URL for Metricool. Sent in chat.",
-   "id": "v13",
-   "format": "quiz",
-   "title": "4 NBA leaders. Bet you miss one.",
-   "planned": "2026-11-18T17:30:00-05:00",
-   "sound": "original synthesized beat (numpy), 120 BPM, countdown ticks + reveal dings, drop after hook; no voice; -14.6 LUFS",
-   "length_s": 25.5,
-   "note": "Stats as of Nov 18, 2026. Post by Nov 20 or leaders may change.",
-   "sources": [
-    "https://www.landofbasketball.com/yearbyyear/2026_2027_season_leaders.htm"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "status": "not posted",
-   "scheduled": null,
-   "platforms": [],
-   "targets": [
-    "tiktok",
-    "instagram"
-   ],
-   "clip": null,
-   "reason": "not posted: Hoopsync7/hoopsync-media is not in this session's authorized repos (push 403), so no public URL for Metricool. Sent in chat.",
-   "id": "v14",
-   "format": "what-if / stat race",
-   "title": "Steph is 38. Still top 5 in scoring.",
-   "planned": "2026-11-18T18:00:00-05:00",
-   "sound": "original synthesized beat (numpy), 128 BPM, drop at stat race, impact at per-36 reveal; no voice; -14.4 LUFS",
-   "length_s": 23.7,
-   "note": "Stats as of Nov 18, 2026. Post by Nov 20 or numbers go stale.",
-   "sources": [
-    "https://www.landofbasketball.com/year_by_year_stats/2026_2027_leaders_points_pg_rs.htm",
-    "https://www.landofbasketball.com/nba_players_season_stats/2027/stephen_curry.htm",
-    "https://www.landofbasketball.com/nba_players_season_stats/2027/stephen_curry_full.htm",
-    "https://www.landofbasketball.com/nba_players/stephen_curry.htm"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "id": "v15",
-   "format": "drill",
-   "title": "Your hesi isn't working (here's the fix)",
-   "scheduled": "2026-11-19T17:30:00-05:00",
-   "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, impact on blow-by; no voice; -14.5 LUFS",
-   "length_s": 25.0,
-   "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-19/hesi_fix.mp4",
-   "metricool_id": 434791077,
-   "sources": []
-  },
-  {
-   "date": "2026-11-19",
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "id": "v16",
-   "format": "trending",
-   "title": "Giannis just cooked his old team",
-   "scheduled": "2026-11-19T18:00:00-05:00",
-   "sound": "original synthesized beat (numpy), 128 BPM, drop at scoreboard, impacts on final + 267; no voice; -14.4 LUFS",
-   "length_s": 21.0,
-   "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-19/giannis_old_team.mp4",
-   "metricool_id": 434793753,
-   "note": "Stats from Nov 18, 2026 games. Evergreen-ish for ~48h.",
-   "sources": [
-    "https://www.landofbasketball.com/nba_daily_summary/20261118.htm"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "id": "v17",
-   "format": "quiz (animated plays)",
-   "title": "3 reads. Most hoopers miss #2.",
-   "scheduled": "2026-11-20T17:30:00-05:00",
-   "sound": "original synthesized beat (numpy), 120 BPM, countdown ticks + reveal dings/impacts, drop after hook; no voice; -14.6 LUFS",
-   "length_s": 22.0,
-   "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-20/three_reads.mp4",
-   "metricool_id": 436107375,
-   "sources": []
-  },
-  {
-   "date": "2026-11-20",
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "id": "v18",
-   "format": "stat race / trending",
-   "title": "A rookie dropped 36. Nobody scored more.",
-   "scheduled": "2026-11-20T18:00:00-05:00",
-   "sound": "original synthesized beat (numpy), 128 BPM, drop at race, impacts on name reveal + final score; no voice; -14.3 LUFS",
-   "length_s": 18.6,
-   "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-20/rookie_36.mp4",
-   "metricool_id": 436109086,
-   "note": "Nov 18 games (Wednesday). Stale after ~Nov 21.",
-   "sources": [
-    "https://www.landofbasketball.com/nba_daily_summary/20261118.htm"
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "id": "v19",
-   "format": "drill",
-   "title": "Stop getting your layup blocked (the floater)",
-   "scheduled": "2026-11-21T17:30:00-05:00",
-   "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, impacts on block + swish; no voice; -14.4 LUFS",
-   "length_s": 23.4,
-   "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-21/floater.mp4",
-   "metricool_id": 437033936,
-   "sources": []
-  },
-  {
-   "date": "2026-11-21",
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "id": "v20",
-   "format": "what-if",
-   "title": "He averages 18.4. Last night: 51.",
-   "scheduled": "2026-11-21T18:00:00-05:00",
-   "sound": "original synthesized beat (numpy), 128 BPM, drop on the 51, impacts on 4,182 + record pill; no voice; -14.7 LUFS",
-   "length_s": 23.2,
-   "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-21/harden_51.mp4",
-   "metricool_id": 437038285,
-   "note": "Nov 20 game. Timely ~48h.",
-   "sources": [
-    "https://www.landofbasketball.com/nba_daily_summary/20261120.htm",
-    "https://www.landofbasketball.com/nba_players_season_stats/2027/james_harden_full.htm",
-    "https://www.basketball-reference.com/leaders/pts_season.html"
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "id": "v21",
-   "format": "quiz (animated plays)",
-   "title": "Travel or nah? Most hoopers miss #3",
-   "scheduled": "2026-11-22T17:30:00-05:00",
-   "sound": "original synthesized beat (numpy), 120 BPM, countdown ticks + reveal dings/impacts, drop after hook; no voice; -14.5 LUFS",
-   "length_s": 23.6,
-   "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-22/travel_or_nah.mp4",
-   "metricool_id": 437977698,
-   "sources": []
-  },
-  {
-   "date": "2026-11-22",
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "id": "v22",
-   "format": "trending / stat compare",
-   "title": "2 guys dropped 50 last night. Only one won.",
-   "scheduled": "2026-11-22T18:00:00-05:00",
-   "sound": "original synthesized beat (numpy), 128 BPM, drop on first player card, impacts on results; no voice; -14.4 LUFS",
-   "length_s": 22.4,
-   "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-22/two_fifties.mp4",
-   "metricool_id": 437980727,
-   "note": "Nov 21 games. Timely ~48h.",
-   "sources": [
-    "https://www.landofbasketball.com/nba_daily_summary/20261121.htm"
-   ]
-  },
-  {
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "date": "2026-11-23",
-   "id": "v23",
-   "format": "drill",
-   "title": "Your crossover gets picked (3 fixes)",
-   "scheduled": "2026-11-23T17:30:00-05:00",
-   "sound": "original synthesized beat (numpy), 120 BPM, drop at fix 1, impacts on steal + sell; no voice; -14.2 LUFS",
-   "length_s": 22.8,
-   "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-23/crossover_fix.mp4",
-   "metricool_id": 439455040,
-   "sources": []
-  },
-  {
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "date": "2026-11-23",
-   "id": "v24",
-   "format": "what-if / stat race",
-   "title": "He steals it 3 times a night",
-   "scheduled": "2026-11-23T18:00:00-05:00",
-   "sound": "original synthesized beat (numpy), 128 BPM, drop at race, impacts on #1 pill + 246; no voice; -14.4 LUFS",
-   "length_s": 21.8,
-   "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-23/pickpocket.mp4",
-   "metricool_id": 439458100,
-   "note": "Steals leaders as of Nov 23, 2026. Stale in ~1 week.",
-   "sources": [
-    "https://www.landofbasketball.com/yearbyyear/2026_2027_season_leaders.htm"
-   ]
-  },
-  {
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "date": "2026-11-24",
-   "id": "v25",
-   "format": "quiz (animated plays)",
-   "title": "Charge or block? Most hoopers get #3 wrong",
-   "scheduled": "2026-11-24T17:30:00-05:00",
-   "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, impacts on each collision, countdown ticks + reveal dings; no voice; -14.5 LUFS",
-   "length_s": 23.2,
-   "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-24/charge_or_block.mp4",
-   "metricool_id": 440917916,
-   "note": "Evergreen rules quiz (NBA restricted-area rule on play 3).",
-   "sources": []
-  },
-  {
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "date": "2026-11-24",
-   "id": "v26",
-   "format": "trending / stat race",
-   "title": "SGA dropped 38 and still took the L",
-   "scheduled": "2026-11-24T18:00:00-05:00",
-   "sound": "original synthesized beat (numpy), 128 BPM, drop at race, impacts on L stamp, #1 pill, 'Lost by 5'; no voice; -14.4 LUFS",
-   "length_s": 20.0,
-   "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-24/sga_38_and_lost.mp4",
-   "metricool_id": 440920403,
-   "note": "Nov 23 games. Stale in ~2 days.",
-   "sources": [
-    "https://www.landofbasketball.com/nba_daily_summary/20261123.htm"
-   ]
-  },
-  {
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "date": "2026-11-25",
-   "id": "v27",
-   "format": "drill",
-   "title": "Your jab step does nothing (3 fixes)",
-   "scheduled": "2026-11-25T17:30:00-05:00",
-   "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, impacts on X + JAB/READ/GO; no voice; -14.4 LUFS",
-   "length_s": 22.6,
-   "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-25/jab_step.mp4",
-   "metricool_id": 442339008,
-   "note": "Evergreen. Lock pivot, short hard jab, read his feet.",
-   "sources": []
-  },
-  {
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "date": "2026-11-25",
-   "id": "v28",
-   "format": "what-if / trending",
-   "title": "Tatum dropped 41. Nobody else was close.",
-   "scheduled": "2026-11-25T18:00:00-05:00",
-   "sound": "original synthesized beat (numpy), 128 BPM, drop at race, impacts on 41, +8 pill, W by 15, 3,362; no voice; -14.4 LUFS",
-   "length_s": 22.2,
-   "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-25/tatum_41.mp4",
-   "metricool_id": 442340821,
-   "note": "Nov 24 games. Stale in ~2 days.",
-   "sources": [
-    "https://www.landofbasketball.com/nba_daily_summary/20261124.htm"
-   ]
-  },
-  {
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "date": "2026-11-26",
-   "id": "v29",
-   "format": "quiz / rate these moves",
-   "title": "We rated 5 moves. #5 is gonna make you mad.",
-   "scheduled": "2026-11-26T17:30:00-05:00",
-   "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, ticks on meter fill + impacts on each rating; no voice; -14.5 LUFS",
-   "file": "videos/2026-11-26/rate_these_moves.mp4",
-   "metricool_id": 443659503,
-   "sources": null
-  },
-  {
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "date": "2026-11-26",
-   "id": "v30",
-   "format": "trending / stat race",
-   "title": "Wemby dropped 44. Still took the L.",
-   "scheduled": "2026-11-26T18:00:00-05:00",
-   "sound": "original synthesized beat (numpy), 128 BPM, drop at stat line, impacts on L stamp, top-scorer pill, '3 of top 5 lost', '44 wasn't enough'; no voice; -14.4 LUFS",
-   "file": "videos/2026-11-26/wemby_44_still_L.mp4",
-   "metricool_id": 443660071,
-   "sources": "landofbasketball.com NBA daily summary Nov 25 2026 (fetched Nov 26)"
-  },
-  {
-   "date": "2026-11-27",
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "id": "v31",
-   "format": "drill",
-   "title": "Your step-back is a travel (3 steps to a clean one)",
-   "scheduled": "2026-11-27T17:30:00-05:00",
-   "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, impacts on travel stamp/extra hop/plant/landing, rep-count ticks; no voice; -14.3 LUFS",
-   "file": "videos/2026-11-27/stepback_travel.mp4",
-   "metricool_id": 444879185,
-   "sources": null
-  },
-  {
-   "date": "2026-11-27",
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "id": "v32",
-   "format": "what-if / stat race",
-   "title": "Luka is on pace for 3,001 points",
-   "scheduled": "2026-11-27T18:00:00-05:00",
-   "sound": "original synthesized beat (numpy), 128 BPM, drop at race, impacts on 3,001 / +4.5 pill / pace / 394 threes; no voice; -14.4 LUFS",
-   "file": "videos/2026-11-27/luka_3000_pace.mp4",
-   "metricool_id": 444880717,
-   "sources": "landofbasketball.com 2026-27 season leaders, fetched 2026-11-27"
-  },
-  {
-   "date": "2026-11-28",
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "id": "v33",
-   "format": "quiz (animated plays)",
-   "title": "You got 3 seconds. Shoot, drive or pass?",
-   "scheduled": "2026-11-28T17:30:00-05:00",
-   "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, countdown ticks, impact + ding on each reveal; no voice; -14.6 LUFS",
-   "file": "videos/2026-11-28/shoot_drive_or_pass.mp4",
-   "metricool_id": 445838123,
-   "sources": null
-  },
-  {
-   "date": "2026-11-28",
-   "status": "scheduled",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "clip": null,
-   "hosting": "github raw (Hoopsync7/hoopsync-media)",
-   "id": "v34",
-   "format": "trending / comeback stat breakdown",
-   "title": "Down 20. Spurs still won.",
-   "scheduled": "2026-11-28T18:00:00-05:00",
-   "sound": "original synthesized beat (numpy), 128 BPM, drop on deficit flip, impacts on 'down 16' pill, 19-after-half pill, 1-for-13, final score; no voice; -14.7 LUFS",
-   "file": "videos/2026-11-28/spurs_down_20.mp4",
-   "metricool_id": 445838144,
-   "sources": "nerdsports.com Spurs-Lakers recap (Nov 27 2026) + San Antonio Express-News via Yahoo Sports (Nov 28 2026), fetched Nov 28; landofbasketball.com refused fetch (robots.txt)"
-  }
- ]
+  "made": [
+    {
+      "date": "2026-11-12",
+      "id": "v01",
+      "format": "quiz",
+      "title": "What level hooper are you?",
+      "status": "waiting for approval"
+    },
+    {
+      "date": "2026-11-12",
+      "id": "v02",
+      "format": "what-if",
+      "title": "Luka is a top-25 scorer at halftime",
+      "status": "waiting for approval",
+      "note": "Stats through Luka's first 10 games (NBA.com, Nov 11). Post by Nov 14 or numbers go stale."
+    },
+    {
+      "date": "2026-11-13",
+      "id": "v03",
+      "format": "trending",
+      "title": "52 points and zero turnovers",
+      "status": "not posted",
+      "note": "GitHub not linked, so no public URL for Metricool. Post by Nov 14.",
+      "sources": [
+        "https://www.espn.com/nba/story/_/id/50468039/cade-cunningham-ausar-thompson-power-pistons-wizards",
+        "https://sports.yahoo.com/articles/cade-cunningham-makes-nba-history-130330294.html"
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "id": "v04",
+      "format": "drill",
+      "title": "The in-and-out (no carry)",
+      "status": "not posted",
+      "note": "GitHub not linked, so no public URL for Metricool. Evergreen.",
+      "sources": []
+    },
+    {
+      "date": "2026-11-14",
+      "id": "v05",
+      "format": "quiz",
+      "title": "Hooper this or that",
+      "status": "scheduled",
+      "scheduled": "2026-11-14T21:45:00-05:00",
+      "platforms": [
+        "tiktok"
+      ],
+      "reason": "hosted via Google Drive link; repo push still blocked",
+      "sources": []
+    },
+    {
+      "date": "2026-11-14",
+      "id": "v06",
+      "format": "what-if",
+      "title": "The Spurs opened 18-0",
+      "status": "scheduled",
+      "scheduled": "2026-11-14T21:15:00-05:00",
+      "platforms": [
+        "tiktok"
+      ],
+      "reason": "hosted via Google Drive link; repo push still blocked",
+      "sources": [
+        "https://www.espn.com/nba/story/_/id/50478136/victor-wembanyama-spurs-rout-warriors-11th-straight-win"
+      ]
+    },
+    {
+      "date": "2026-11-15",
+      "id": "v07",
+      "format": "trending",
+      "title": "4 starters out. Cavs still won.",
+      "status": "scheduled",
+      "scheduled": "2026-11-15T18:00:00-05:00",
+      "platforms": [
+        "tiktok"
+      ],
+      "reason": "hosted via Google Drive link; repo push blocked",
+      "sources": [
+        "https://www.espn.com/nba/story/_/id/50485303/cavaliers-starting-five-vs-mavs-flight-delay"
+      ]
+    },
+    {
+      "date": "2026-11-15",
+      "id": "v08",
+      "format": "drill",
+      "title": "The Euro step in 3 steps",
+      "status": "not posted",
+      "scheduled": null,
+      "platforms": [],
+      "reason": "no public link: repo push blocked and Drive public sharing was not allowed this run. Evergreen.",
+      "sources": []
+    },
+    {
+      "date": "2026-11-16",
+      "id": "v09",
+      "format": "quiz",
+      "title": "Where's the right pass?",
+      "status": "not posted",
+      "scheduled": null,
+      "planned": "2026-11-16T17:30:00-05:00",
+      "platforms": [],
+      "targets": [
+        "tiktok",
+        "instagram"
+      ],
+      "clip": null,
+      "sound": "narration (kokoro am_michael, 1.1x), no music: music/ folder missing",
+      "length_s": 23.7,
+      "reason": "not posted: no public link. Repo push blocked (Hoopsync7/hoopsync-media not authorized for this session) and Drive 'anyone with link' sharing was denied; Metricool cannot read a private Drive file. Video saved to Drive (private) and sent in chat.",
+      "sources": []
+    },
+    {
+      "date": "2026-11-16",
+      "id": "v10",
+      "format": "what-if / stat race",
+      "title": "60 blocks. 2nd place: 31.",
+      "status": "not posted",
+      "scheduled": null,
+      "planned": "2026-11-16T18:00:00-05:00",
+      "platforms": [],
+      "targets": [
+        "tiktok",
+        "instagram"
+      ],
+      "clip": null,
+      "sound": "narration (kokoro am_michael, 1.1x), no music: music/ folder missing",
+      "length_s": 20.6,
+      "reason": "not posted: no public link. Repo push blocked (Hoopsync7/hoopsync-media not authorized for this session) and Drive 'anyone with link' sharing was denied; Metricool cannot read a private Drive file. Video saved to Drive (private) and sent in chat.",
+      "note": "Stats as of Nov 16, 2026. Post by Nov 18 or numbers go stale.",
+      "sources": [
+        "https://fantasydata.com/nba/leaders/player/blocks",
+        "https://www.landofbasketball.com/nba_players_season_stats/2027/victor_wembanyama.htm",
+        "https://www.landofbasketball.com/nba_daily_summary/20261115.htm"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "id": "v11",
+      "format": "drill",
+      "title": "Your guide hand is ruining your shot",
+      "status": "not posted",
+      "scheduled": null,
+      "planned": "2026-11-17T17:30:00-05:00",
+      "platforms": [],
+      "targets": [
+        "tiktok",
+        "instagram"
+      ],
+      "clip": null,
+      "sound": "original synthesized beat (numpy), 120 BPM, drop at payoff; no voice; -14 LUFS",
+      "length_s": 21.5,
+      "reason": "not posted: Hoopsync7/hoopsync-media is not in this session's authorized repos (push 403), so no public URL for Metricool. Sent in chat.",
+      "sources": []
+    },
+    {
+      "date": "2026-11-17",
+      "id": "v12",
+      "format": "trending",
+      "title": "Rookie just hit 7 threes",
+      "status": "not posted",
+      "scheduled": null,
+      "planned": "2026-11-17T18:00:00-05:00",
+      "platforms": [],
+      "targets": [
+        "tiktok",
+        "instagram"
+      ],
+      "clip": null,
+      "sound": "original synthesized beat (numpy), 128 BPM, drop at payoff; no voice; -14 LUFS",
+      "length_s": 18.5,
+      "reason": "not posted: Hoopsync7/hoopsync-media is not in this session's authorized repos (push 403), so no public URL for Metricool. Sent in chat.",
+      "note": "Stats as of Nov 17, 2026 (Nov 16 game). Post by Nov 19 or it goes stale.",
+      "sources": [
+        "https://www.landofbasketball.com/nba_daily_summary/20261116.htm",
+        "https://www.landofbasketball.com/nba_players_season_stats/2027/cameron_boozer_full.htm"
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "status": "not posted",
+      "scheduled": null,
+      "platforms": [],
+      "targets": [
+        "tiktok",
+        "instagram"
+      ],
+      "clip": null,
+      "reason": "not posted: Hoopsync7/hoopsync-media is not in this session's authorized repos (push 403), so no public URL for Metricool. Sent in chat.",
+      "id": "v13",
+      "format": "quiz",
+      "title": "4 NBA leaders. Bet you miss one.",
+      "planned": "2026-11-18T17:30:00-05:00",
+      "sound": "original synthesized beat (numpy), 120 BPM, countdown ticks + reveal dings, drop after hook; no voice; -14.6 LUFS",
+      "length_s": 25.5,
+      "note": "Stats as of Nov 18, 2026. Post by Nov 20 or leaders may change.",
+      "sources": [
+        "https://www.landofbasketball.com/yearbyyear/2026_2027_season_leaders.htm"
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "status": "not posted",
+      "scheduled": null,
+      "platforms": [],
+      "targets": [
+        "tiktok",
+        "instagram"
+      ],
+      "clip": null,
+      "reason": "not posted: Hoopsync7/hoopsync-media is not in this session's authorized repos (push 403), so no public URL for Metricool. Sent in chat.",
+      "id": "v14",
+      "format": "what-if / stat race",
+      "title": "Steph is 38. Still top 5 in scoring.",
+      "planned": "2026-11-18T18:00:00-05:00",
+      "sound": "original synthesized beat (numpy), 128 BPM, drop at stat race, impact at per-36 reveal; no voice; -14.4 LUFS",
+      "length_s": 23.7,
+      "note": "Stats as of Nov 18, 2026. Post by Nov 20 or numbers go stale.",
+      "sources": [
+        "https://www.landofbasketball.com/year_by_year_stats/2026_2027_leaders_points_pg_rs.htm",
+        "https://www.landofbasketball.com/nba_players_season_stats/2027/stephen_curry.htm",
+        "https://www.landofbasketball.com/nba_players_season_stats/2027/stephen_curry_full.htm",
+        "https://www.landofbasketball.com/nba_players/stephen_curry.htm"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "id": "v15",
+      "format": "drill",
+      "title": "Your hesi isn't working (here's the fix)",
+      "scheduled": "2026-11-19T17:30:00-05:00",
+      "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, impact on blow-by; no voice; -14.5 LUFS",
+      "length_s": 25.0,
+      "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-19/hesi_fix.mp4",
+      "metricool_id": 434791077,
+      "sources": []
+    },
+    {
+      "date": "2026-11-19",
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "id": "v16",
+      "format": "trending",
+      "title": "Giannis just cooked his old team",
+      "scheduled": "2026-11-19T18:00:00-05:00",
+      "sound": "original synthesized beat (numpy), 128 BPM, drop at scoreboard, impacts on final + 267; no voice; -14.4 LUFS",
+      "length_s": 21.0,
+      "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-19/giannis_old_team.mp4",
+      "metricool_id": 434793753,
+      "note": "Stats from Nov 18, 2026 games. Evergreen-ish for ~48h.",
+      "sources": [
+        "https://www.landofbasketball.com/nba_daily_summary/20261118.htm"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "id": "v17",
+      "format": "quiz (animated plays)",
+      "title": "3 reads. Most hoopers miss #2.",
+      "scheduled": "2026-11-20T17:30:00-05:00",
+      "sound": "original synthesized beat (numpy), 120 BPM, countdown ticks + reveal dings/impacts, drop after hook; no voice; -14.6 LUFS",
+      "length_s": 22.0,
+      "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-20/three_reads.mp4",
+      "metricool_id": 436107375,
+      "sources": []
+    },
+    {
+      "date": "2026-11-20",
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "id": "v18",
+      "format": "stat race / trending",
+      "title": "A rookie dropped 36. Nobody scored more.",
+      "scheduled": "2026-11-20T18:00:00-05:00",
+      "sound": "original synthesized beat (numpy), 128 BPM, drop at race, impacts on name reveal + final score; no voice; -14.3 LUFS",
+      "length_s": 18.6,
+      "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-20/rookie_36.mp4",
+      "metricool_id": 436109086,
+      "note": "Nov 18 games (Wednesday). Stale after ~Nov 21.",
+      "sources": [
+        "https://www.landofbasketball.com/nba_daily_summary/20261118.htm"
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "id": "v19",
+      "format": "drill",
+      "title": "Stop getting your layup blocked (the floater)",
+      "scheduled": "2026-11-21T17:30:00-05:00",
+      "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, impacts on block + swish; no voice; -14.4 LUFS",
+      "length_s": 23.4,
+      "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-21/floater.mp4",
+      "metricool_id": 437033936,
+      "sources": []
+    },
+    {
+      "date": "2026-11-21",
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "id": "v20",
+      "format": "what-if",
+      "title": "He averages 18.4. Last night: 51.",
+      "scheduled": "2026-11-21T18:00:00-05:00",
+      "sound": "original synthesized beat (numpy), 128 BPM, drop on the 51, impacts on 4,182 + record pill; no voice; -14.7 LUFS",
+      "length_s": 23.2,
+      "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-21/harden_51.mp4",
+      "metricool_id": 437038285,
+      "note": "Nov 20 game. Timely ~48h.",
+      "sources": [
+        "https://www.landofbasketball.com/nba_daily_summary/20261120.htm",
+        "https://www.landofbasketball.com/nba_players_season_stats/2027/james_harden_full.htm",
+        "https://www.basketball-reference.com/leaders/pts_season.html"
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "id": "v21",
+      "format": "quiz (animated plays)",
+      "title": "Travel or nah? Most hoopers miss #3",
+      "scheduled": "2026-11-22T17:30:00-05:00",
+      "sound": "original synthesized beat (numpy), 120 BPM, countdown ticks + reveal dings/impacts, drop after hook; no voice; -14.5 LUFS",
+      "length_s": 23.6,
+      "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-22/travel_or_nah.mp4",
+      "metricool_id": 437977698,
+      "sources": []
+    },
+    {
+      "date": "2026-11-22",
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "id": "v22",
+      "format": "trending / stat compare",
+      "title": "2 guys dropped 50 last night. Only one won.",
+      "scheduled": "2026-11-22T18:00:00-05:00",
+      "sound": "original synthesized beat (numpy), 128 BPM, drop on first player card, impacts on results; no voice; -14.4 LUFS",
+      "length_s": 22.4,
+      "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-22/two_fifties.mp4",
+      "metricool_id": 437980727,
+      "note": "Nov 21 games. Timely ~48h.",
+      "sources": [
+        "https://www.landofbasketball.com/nba_daily_summary/20261121.htm"
+      ]
+    },
+    {
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "date": "2026-11-23",
+      "id": "v23",
+      "format": "drill",
+      "title": "Your crossover gets picked (3 fixes)",
+      "scheduled": "2026-11-23T17:30:00-05:00",
+      "sound": "original synthesized beat (numpy), 120 BPM, drop at fix 1, impacts on steal + sell; no voice; -14.2 LUFS",
+      "length_s": 22.8,
+      "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-23/crossover_fix.mp4",
+      "metricool_id": 439455040,
+      "sources": []
+    },
+    {
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "date": "2026-11-23",
+      "id": "v24",
+      "format": "what-if / stat race",
+      "title": "He steals it 3 times a night",
+      "scheduled": "2026-11-23T18:00:00-05:00",
+      "sound": "original synthesized beat (numpy), 128 BPM, drop at race, impacts on #1 pill + 246; no voice; -14.4 LUFS",
+      "length_s": 21.8,
+      "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-23/pickpocket.mp4",
+      "metricool_id": 439458100,
+      "note": "Steals leaders as of Nov 23, 2026. Stale in ~1 week.",
+      "sources": [
+        "https://www.landofbasketball.com/yearbyyear/2026_2027_season_leaders.htm"
+      ]
+    },
+    {
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "date": "2026-11-24",
+      "id": "v25",
+      "format": "quiz (animated plays)",
+      "title": "Charge or block? Most hoopers get #3 wrong",
+      "scheduled": "2026-11-24T17:30:00-05:00",
+      "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, impacts on each collision, countdown ticks + reveal dings; no voice; -14.5 LUFS",
+      "length_s": 23.2,
+      "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-24/charge_or_block.mp4",
+      "metricool_id": 440917916,
+      "note": "Evergreen rules quiz (NBA restricted-area rule on play 3).",
+      "sources": []
+    },
+    {
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "date": "2026-11-24",
+      "id": "v26",
+      "format": "trending / stat race",
+      "title": "SGA dropped 38 and still took the L",
+      "scheduled": "2026-11-24T18:00:00-05:00",
+      "sound": "original synthesized beat (numpy), 128 BPM, drop at race, impacts on L stamp, #1 pill, 'Lost by 5'; no voice; -14.4 LUFS",
+      "length_s": 20.0,
+      "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-24/sga_38_and_lost.mp4",
+      "metricool_id": 440920403,
+      "note": "Nov 23 games. Stale in ~2 days.",
+      "sources": [
+        "https://www.landofbasketball.com/nba_daily_summary/20261123.htm"
+      ]
+    },
+    {
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "date": "2026-11-25",
+      "id": "v27",
+      "format": "drill",
+      "title": "Your jab step does nothing (3 fixes)",
+      "scheduled": "2026-11-25T17:30:00-05:00",
+      "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, impacts on X + JAB/READ/GO; no voice; -14.4 LUFS",
+      "length_s": 22.6,
+      "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-25/jab_step.mp4",
+      "metricool_id": 442339008,
+      "note": "Evergreen. Lock pivot, short hard jab, read his feet.",
+      "sources": []
+    },
+    {
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "date": "2026-11-25",
+      "id": "v28",
+      "format": "what-if / trending",
+      "title": "Tatum dropped 41. Nobody else was close.",
+      "scheduled": "2026-11-25T18:00:00-05:00",
+      "sound": "original synthesized beat (numpy), 128 BPM, drop at race, impacts on 41, +8 pill, W by 15, 3,362; no voice; -14.4 LUFS",
+      "length_s": 22.2,
+      "media": "https://raw.githubusercontent.com/Hoopsync7/hoopsync-media/main/videos/2026-11-25/tatum_41.mp4",
+      "metricool_id": 442340821,
+      "note": "Nov 24 games. Stale in ~2 days.",
+      "sources": [
+        "https://www.landofbasketball.com/nba_daily_summary/20261124.htm"
+      ]
+    },
+    {
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "date": "2026-11-26",
+      "id": "v29",
+      "format": "quiz / rate these moves",
+      "title": "We rated 5 moves. #5 is gonna make you mad.",
+      "scheduled": "2026-11-26T17:30:00-05:00",
+      "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, ticks on meter fill + impacts on each rating; no voice; -14.5 LUFS",
+      "file": "videos/2026-11-26/rate_these_moves.mp4",
+      "metricool_id": 443659503,
+      "sources": null
+    },
+    {
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "date": "2026-11-26",
+      "id": "v30",
+      "format": "trending / stat race",
+      "title": "Wemby dropped 44. Still took the L.",
+      "scheduled": "2026-11-26T18:00:00-05:00",
+      "sound": "original synthesized beat (numpy), 128 BPM, drop at stat line, impacts on L stamp, top-scorer pill, '3 of top 5 lost', '44 wasn't enough'; no voice; -14.4 LUFS",
+      "file": "videos/2026-11-26/wemby_44_still_L.mp4",
+      "metricool_id": 443660071,
+      "sources": "landofbasketball.com NBA daily summary Nov 25 2026 (fetched Nov 26)"
+    },
+    {
+      "date": "2026-11-27",
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "id": "v31",
+      "format": "drill",
+      "title": "Your step-back is a travel (3 steps to a clean one)",
+      "scheduled": "2026-11-27T17:30:00-05:00",
+      "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, impacts on travel stamp/extra hop/plant/landing, rep-count ticks; no voice; -14.3 LUFS",
+      "file": "videos/2026-11-27/stepback_travel.mp4",
+      "metricool_id": 444879185,
+      "sources": null
+    },
+    {
+      "date": "2026-11-27",
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "id": "v32",
+      "format": "what-if / stat race",
+      "title": "Luka is on pace for 3,001 points",
+      "scheduled": "2026-11-27T18:00:00-05:00",
+      "sound": "original synthesized beat (numpy), 128 BPM, drop at race, impacts on 3,001 / +4.5 pill / pace / 394 threes; no voice; -14.4 LUFS",
+      "file": "videos/2026-11-27/luka_3000_pace.mp4",
+      "metricool_id": 444880717,
+      "sources": "landofbasketball.com 2026-27 season leaders, fetched 2026-11-27"
+    },
+    {
+      "date": "2026-11-28",
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "id": "v33",
+      "format": "quiz (animated plays)",
+      "title": "You got 3 seconds. Shoot, drive or pass?",
+      "scheduled": "2026-11-28T17:30:00-05:00",
+      "sound": "original synthesized beat (numpy), 120 BPM, drop after hook, countdown ticks, impact + ding on each reveal; no voice; -14.6 LUFS",
+      "file": "videos/2026-11-28/shoot_drive_or_pass.mp4",
+      "metricool_id": 445838123,
+      "sources": null
+    },
+    {
+      "date": "2026-11-28",
+      "status": "scheduled",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "id": "v34",
+      "format": "trending / comeback stat breakdown",
+      "title": "Down 20. Spurs still won.",
+      "scheduled": "2026-11-28T18:00:00-05:00",
+      "sound": "original synthesized beat (numpy), 128 BPM, drop on deficit flip, impacts on 'down 16' pill, 19-after-half pill, 1-for-13, final score; no voice; -14.7 LUFS",
+      "file": "videos/2026-11-28/spurs_down_20.mp4",
+      "metricool_id": 445838144,
+      "sources": "nerdsports.com Spurs-Lakers recap (Nov 27 2026) + San Antonio Express-News via Yahoo Sports (Nov 28 2026), fetched Nov 28; landofbasketball.com refused fetch (robots.txt)"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "v35",
+      "format": "drill",
+      "title": "Your spin move gets picked (3 fixes)",
+      "status": "scheduled",
+      "scheduled": "2026-11-29T17:30:00-05:00",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "sound": "original synthesized beat (numpy), 120 BPM, impacts on each fix reveal; no voice; -14.5 LUFS",
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "file": "videos/2026-11-29/spin_move.mp4",
+      "metricool_id": 446840878,
+      "sources": "none (technique only)"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "v36",
+      "format": "what-if / stat race",
+      "title": "A 3-18 team just beat OKC",
+      "status": "scheduled",
+      "scheduled": "2026-11-29T18:00:00-05:00",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "sound": "original synthesized beat (numpy), 128 BPM, drop on 3rd-quarter 34-18 swing; no voice; -14.3 LUFS",
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "file": "videos/2026-11-29/bucks_upset.mp4",
+      "metricool_id": 446842177,
+      "sources": "ESPN/AP recap Bucks 119-111 Thunder (Nov 28 2026) + VAVEL pregame (Ware 6.7 rpg), fetched Nov 29; landofbasketball.com refused fetch (robots.txt)"
+    }
+  ]
 }
