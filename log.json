@@ -716,6 +716,25 @@
    "file": "videos/2026-11-30/barnes_41.mp4",
    "metricool_id": 448472861,
    "sources": "ESPN/AP recap Raptors 118-105 Nuggets (Nov 29 2026), fetched Nov 30; landofbasketball.com (robots) and nba.com Starting 5 not fetchable"
+  },
+  {
+   "date": "2026-12-01",
+   "id": "v39",
+   "format": "drill",
+   "title": "Your pull-up is too slow (3 fixes)",
+   "status": "scheduled",
+   "scheduled": "2026-12-01T18:00:00-05:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "clip": null,
+   "sound": "original synthesized beat (numpy), 120 BPM, impacts on block/fix reveals, dings on checkmarks; no voice; -14.5 LUFS",
+   "hosting": "github raw (Hoopsync7/hoopsync-media)",
+   "file": "videos/2026-12-01/pullup_fix.mp4",
+   "metricool_id": 450098346,
+   "sources": "none (technique video, no stats)"
   }
  ]
 }
