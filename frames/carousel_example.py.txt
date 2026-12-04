@@ -1,0 +1,64 @@
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
+W, H = 1080, 1350
+BG = (18, 14, 11); ORANGE = (255, 122, 47); CREAM = (246, 239, 232); MUTED = (166, 154, 142)
+ANTON = "fonts/Anton-Regular.ttf"; INTER = "fonts/Inter.ttf"
+
+def font(p, s, w=None):
+    f = ImageFont.truetype(p, s)
+    if w:
+        try: f.set_variation_by_axes([14, w] if p == INTER else [w])
+        except Exception:
+            try: f.set_variation_by_axes([w])
+            except Exception: pass
+    return f
+
+def sharp(im):
+    im = im.filter(ImageFilter.UnsharpMask(radius=2, percent=90, threshold=2))
+    return ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.08)).enhance(1.05)
+
+def crop_box(src, box, size):
+    im = Image.open(src).convert("RGB").crop(box).resize(size, Image.LANCZOS)
+    return sharp(im)
+
+def rounded(im, r):
+    m = Image.new("L", im.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, *im.size], r, fill=255)
+    return im, m
+
+def center(d, y, text, f, fill):
+    w = d.textlength(text, font=f); d.text(((W - w) / 2, y), text, font=f, fill=fill)
+
+def slide(path, label, name, src, box, bullets, n):
+    im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
+    center(d, 70, label.upper(), font(ANTON, 128), CREAM)
+    d.rectangle([W / 2 - 60, 232, W / 2 + 60, 240], fill=ORANGE)
+    ph, m = rounded(crop_box(src, box, (940, 700)), 36)
+    im.paste(ph, (70, 280), m)
+    d.text((70, 1010), name.upper(), font=font(ANTON, 84), fill=ORANGE)
+    y = 1118
+    fb = font(INTER, 38, 800)
+    for b in bullets:
+        d.ellipse([74, y + 16, 90, y + 32], fill=CREAM)
+        d.text((110, y), b, font=fb, fill=CREAM); y += 62
+    d.text((W - 110, H - 60), f"{n}/5", font=font(INTER, 26, 600), fill=MUTED)
+    im.save(path, quality=95)
+
+# cover
+src = Image.open("img/kyr2.png").convert("RGB").crop((0, 250, 720, 1150)).resize((W, H), Image.LANCZOS)
+src = sharp(src)
+grad = Image.new("L", (1, H)); [grad.putpixel((0, y), int(255 * max(0, (y - 520) / 830) ** 1.2)) for y in range(H)]
+dark = Image.new("RGB", (W, H), BG); cov = Image.composite(dark, src, grad.resize((W, H)))
+d = ImageDraw.Draw(cov)
+center(d, 930, "PLAYERS TO STUDY", font(ANTON, 118), CREAM)
+center(d, 1080, "IF YOU'RE A...", font(ANTON, 118), ORANGE)
+center(d, 1250, "swipe →", font(INTER, 34, 700), MUTED)
+cov.save("out/1.jpg", quality=95)
+
+slide("out/2.jpg", "Shot creator", "Luka Dončić", "img/luka.png", (0, 0, 838, 678),
+      ["Step-back off the dribble", "Changes speed to create space", "Reads help D before he passes"], 2)
+slide("out/3.jpg", "Slasher", "Giannis Antetokounmpo", "img/gia.png", (256, 0, 1661, 1040),
+      ["Long Euro step strides", "Attacks the rim in transition", "Finishes through contact"], 3)
+slide("out/4.jpg", "Ball handler", "Kyrie Irving", "img/kyr.png", (0, 285, 720, 821),
+      ["Keeps the ball low and tight", "Hesi into a quick burst", "Finishes with either hand"], 4)
+slide("out/5.jpg", "Scorer", "Kobe Bryant", "img/kobe.png", (183, 0, 1024, 680),
+      ["Footwork before the fadeaway", "Turnaround from the post", "Mamba mentality: outwork everyone"], 5)
+print("ok")
