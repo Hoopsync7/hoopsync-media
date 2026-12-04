@@ -754,6 +754,39 @@
       "file": "videos/2026-12-02/kat_20_straight.mp4",
       "metricool_id": 451647411,
       "sources": "NBA (X post, Dec 1) via wire.report; ESPN recap Bulls-Knicks Dec 1; cbssports.com player page (as of Dec 2, 2026)"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "c01",
+      "format": "carousel",
+      "title": "Moves to steal from the pros (step-back, Euro step, hesi cross, turnaround fade)",
+      "topic": "signature moves to steal + how to drill them",
+      "slides": 5,
+      "cover_frame": "frames/kyr.png",
+      "frames": [
+        "kyr.png",
+        "luka.png",
+        "gia.png",
+        "kyr2.png",
+        "kobe.png"
+      ],
+      "status": "scheduled",
+      "scheduled": "2026-12-04T17:30:00-05:00",
+      "platforms": [
+        "tiktok",
+        "instagram"
+      ],
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "files": [
+        "videos/2026-12-04/1.jpg",
+        "videos/2026-12-04/2.jpg",
+        "videos/2026-12-04/3.jpg",
+        "videos/2026-12-04/4.jpg",
+        "videos/2026-12-04/5.jpg"
+      ],
+      "metricool_id": 454741852,
+      "metricool_posts_this_month": 3,
+      "sources": "none (technique only); frames from team-provided NBA footage"
     }
   ]
 }
