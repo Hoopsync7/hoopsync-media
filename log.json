@@ -787,6 +787,42 @@
       "metricool_id": 454741852,
       "metricool_posts_this_month": 3,
       "sources": "none (technique only); frames from team-provided NBA footage"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "c02",
+      "format": "carousel",
+      "carousel_type": "B (players to study)",
+      "title": "4 levels of scoring + who to study",
+      "topic": "scoring levels (rim / touch / mid-range / deep three) with one player to study for each",
+      "slides": 6,
+      "cover_frame": "frames/gia2.png",
+      "frames": [
+        "gia2.png",
+        "gia.png",
+        "kyr2.png",
+        "kobe.png",
+        "luka.png"
+      ],
+      "status": "scheduled",
+      "scheduled": "2026-12-07T17:30:00-05:00",
+      "platforms": [
+        "tiktok",
+        "instagram"
+      ],
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "files": [
+        "videos/2026-12-07/1.jpg",
+        "videos/2026-12-07/2.jpg",
+        "videos/2026-12-07/3.jpg",
+        "videos/2026-12-07/4.jpg",
+        "videos/2026-12-07/5.jpg",
+        "videos/2026-12-07/6.jpg"
+      ],
+      "metricool_id": 458450996,
+      "metricool_posts_this_month": 4,
+      "note": "Dec 6 position checklist (A) not in log or Metricool; treated as made per task prompt, so chose B. No wide game frame available, so quiz (C) not possible.",
+      "sources": "none (technique only); frames from team-provided NBA footage"
     }
   ]
 }
