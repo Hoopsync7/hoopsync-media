@@ -1,0 +1,62 @@
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
+W, H = 1080, 1350
+BG = (18, 14, 11); ORANGE = (255, 122, 47); CREAM = (246, 239, 232); INK = (24, 20, 17); MUTED = (120, 110, 100)
+ANTON = "fonts/Anton-Regular.ttf"; INTER = "fonts/Inter.ttf"
+
+def inter(s, w):
+    f = ImageFont.truetype(INTER, s)
+    try: f.set_variation_by_axes([14, w])
+    except Exception: pass
+    return f
+
+def cover(path, src, box, l1, l2):
+    im = Image.open(src).convert("RGB").crop(box).resize((W, H), Image.LANCZOS)
+    im = ImageEnhance.Contrast(im.filter(ImageFilter.UnsharpMask(2, 90, 2))).enhance(1.05)
+    g = Image.new("L", (1, H))
+    for y in range(H): g.putpixel((0, y), int(255 * max(0, (y - 500) / 850) ** 1.1))
+    im = Image.composite(Image.new("RGB", (W, H), BG), im, g.resize((W, H)))
+    d = ImageDraw.Draw(im)
+    for y, t, c in ((930, l1, CREAM), (1080, l2, ORANGE)):
+        f = ImageFont.truetype(ANTON, 112); w = d.textlength(t, font=f); d.text(((W - w) / 2, y), t, font=f, fill=c)
+    f = inter(34, 700); t = "swipe →"; d.text(((W - d.textlength(t, font=f)) / 2, 1252), t, font=f, fill=(200, 190, 180))
+    im.save(path, quality=95)
+
+def sheet(path, title, tag, sections, n, N):
+    im = Image.new("RGB", (W, H), CREAM); d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, W, 16], fill=ORANGE)
+    d.text((70, 60), title.upper(), font=ImageFont.truetype(ANTON, 104), fill=INK)
+    d.text((72, 200), tag, font=inter(32, 600), fill=MUTED)
+    y = 275
+    for head, items in sections:
+        d.text((70, y), head.upper(), font=ImageFont.truetype(ANTON, 50), fill=ORANGE); y += 74
+        for it in items:
+            d.ellipse([74, y + 6, 112, y + 44], outline=INK, width=4)
+            d.text((136, y), it, font=inter(38, 600), fill=INK); y += 62
+        y += 26
+    d.text((W - 110, H - 60), f"{n}/{N}", font=inter(26, 600), fill=MUTED)
+    assert y < H - 70, (title, y)
+    im.save(path, quality=95)
+
+N = 5
+cover("out/w1.jpg", "img/kobe.png", (333, 0, 877, 680), "YOUR WORKOUT IF", "YOUR POSITION IS...")
+sheet("out/w2.jpg", "Point Guard ⚡".replace(" ⚡", ""), "handle pressure. run the offense.", [
+    ("Handles", ["3 min pound dribbles (each hand)", "50x in-and-out → crossover", "50x hesi → explode", "2-ball dribbling, 5 min"]),
+    ("Shooting", ["20x free throws", "30x pull-up midranges", "20x floaters (both sides)", "20x step-back threes"]),
+    ("Focus on", ["Eyes up while you dribble", "Getting downhill off the screen"]),
+], 2, N)
+sheet("out/w3.jpg", "Shooting Guard", "get open. knock it down.", [
+    ("Shooting", ["20x free throws", "40x catch-and-shoot threes", "30x 1-dribble pull-ups", "20x off-screen curl jumpers"]),
+    ("Moves", ["20x jab step → shoot or drive", "20x shot fake → 1 dribble → J"]),
+    ("Focus on", ["Moving without the ball", "Corner 3s", "Same release every shot"]),
+], 3, N)
+sheet("out/w4.jpg", "Small Forward", "score from all three levels.", [
+    ("Shooting", ["20x free throws", "30x elbow jumpers", "20x corner threes"]),
+    ("Scoring", ["20x wing drives (each side)", "20x Euro step finishes", "20x post-up turnaround J's"]),
+    ("Focus on", ["Finishing through contact", "Using your size on smaller guards", "Guarding 1 through 4"]),
+], 4, N)
+sheet("out/w5.jpg", "Big Man", "own the paint.", [
+    ("Finishing", ["50x Mikan drill (each hand)", "20x drop step finishes", "20x jump hooks (both shoulders)"]),
+    ("Shooting", ["20x free throws", "20x short corner J's", "20x face-up elbow J's"]),
+    ("Focus on", ["Boxing out every shot", "Setting hard screens, then rolling", "Verticality on defense"]),
+], 5, N)
+print("ok")
