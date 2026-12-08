@@ -823,6 +823,36 @@
       "metricool_posts_this_month": 4,
       "note": "Dec 6 position checklist (A) not in log or Metricool; treated as made per task prompt, so chose B. No wide game frame available, so quiz (C) not possible.",
       "sources": "none (technique only); frames from team-provided NBA footage"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "c03",
+      "format": "carousel",
+      "carousel_type": "A (checklist workouts)",
+      "title": "Your handles workout if you're... beginner / intermediate / advanced",
+      "topic": "ball handling workout by skill level",
+      "slides": 4,
+      "cover_frame": "frames/kyr2.png",
+      "frames": [
+        "kyr2.png"
+      ],
+      "status": "scheduled",
+      "scheduled": "2026-12-08T17:30:00-05:00",
+      "platforms": [
+        "tiktok",
+        "instagram"
+      ],
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "files": [
+        "videos/2026-12-08/1.jpg",
+        "videos/2026-12-08/2.jpg",
+        "videos/2026-12-08/3.jpg",
+        "videos/2026-12-08/4.jpg"
+      ],
+      "audio": "tiktokData.autoAddMusic true (TikTok adds a sound); instagram image post",
+      "metricool_id": 459949166,
+      "metricool_posts_this_month": 5,
+      "sources": "none (technique only); frames from team-provided NBA footage"
     }
   ]
 }
