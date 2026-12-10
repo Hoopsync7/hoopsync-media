@@ -853,6 +853,31 @@
       "metricool_id": 459949166,
       "metricool_posts_this_month": 5,
       "sources": "none (technique only); frames from team-provided NBA footage"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "v41",
+      "format": "drill (video)",
+      "carousel_type": null,
+      "title": "Stop getting blown by (3 fixes: get low, slide don't cross, arm's length) + zig-zag slides",
+      "topic": "on-ball defense footwork",
+      "cover_frame": null,
+      "status": "scheduled",
+      "scheduled": "2026-12-10T17:30:00-05:00",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "clip": null,
+      "audio": "original synthesized beat (numpy), 124 BPM, drop after hook, impacts/dings on fixes, ticks on drill path; no voice; -14.3 LUFS",
+      "sound": "original synthesized beat (numpy), 124 BPM; no voice; -14.3 LUFS",
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "file": "videos/2026-12-10/stop_getting_blown_by.mp4",
+      "length_s": 24.4,
+      "metricool_id": 463067850,
+      "metricool_posts_this_month": 6,
+      "sources": "none (technique video, no stats, no NBA footage)"
     }
   ]
 }
