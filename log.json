@@ -878,6 +878,41 @@
       "metricool_id": 463067850,
       "metricool_posts_this_month": 6,
       "sources": "none (technique video, no stats, no NBA footage)"
+    },
+    {
+      "id": "c04",
+      "date": "2026-12-11",
+      "format": "carousel",
+      "carousel_type": "B (players to study)",
+      "title": "Steal their footwork (side-step three, spin move, wrong-foot layup, jab step)",
+      "topic": "best footwork to study: one footwork move per player + a drill for each",
+      "cover_frame": "frames/kyr.png",
+      "frames": [
+        "kyr.png",
+        "luka.png",
+        "gia.png",
+        "kyr2.png",
+        "kobe.png"
+      ],
+      "files": [
+        "videos/2026-12-11/1.jpg",
+        "videos/2026-12-11/2.jpg",
+        "videos/2026-12-11/3.jpg",
+        "videos/2026-12-11/4.jpg",
+        "videos/2026-12-11/5.jpg"
+      ],
+      "slides": 5,
+      "platforms": [
+        "tiktok",
+        "instagram"
+      ],
+      "scheduled": "2026-12-11T17:30:00-05:00",
+      "status": "scheduled",
+      "metricool_id": 464527382,
+      "metricool_posts_this_month": 7,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "audio": "tiktokData.autoAddMusic true (TikTok adds a sound); instagram image post",
+      "sources": "none (technique only); frames from team-provided NBA footage"
     }
   ]
 }
