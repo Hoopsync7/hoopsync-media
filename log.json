@@ -913,6 +913,36 @@
       "hosting": "github raw (Hoopsync7/hoopsync-media)",
       "audio": "tiktokData.autoAddMusic true (TikTok adds a sound); instagram image post",
       "sources": "none (technique only); frames from team-provided NBA footage"
+    },
+    {
+      "id": "c05",
+      "date": "2026-12-14",
+      "format": "carousel",
+      "carousel_type": "A (checklist workouts)",
+      "title": "Your workout if you have... no hoop / a driveway hoop / a whole gym",
+      "topic": "workout by setting (no hoop, driveway, solo gym)",
+      "slides": 4,
+      "cover_frame": "frames/gia.png",
+      "frames": [
+        "gia.png"
+      ],
+      "files": [
+        "videos/2026-12-14/1.jpg",
+        "videos/2026-12-14/2.jpg",
+        "videos/2026-12-14/3.jpg",
+        "videos/2026-12-14/4.jpg"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram"
+      ],
+      "scheduled": "2026-12-14T17:30:00-05:00",
+      "status": "scheduled",
+      "metricool_id": 468452580,
+      "metricool_posts_this_month": 8,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "audio": "tiktokData.autoAddMusic true (TikTok adds a sound); instagram image post",
+      "sources": "none (technique only); frames from team-provided NBA footage"
     }
   ]
 }
