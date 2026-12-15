@@ -943,6 +943,38 @@
       "hosting": "github raw (Hoopsync7/hoopsync-media)",
       "audio": "tiktokData.autoAddMusic true (TikTok adds a sound); instagram image post",
       "sources": "none (technique only); frames from team-provided NBA footage"
+    },
+    {
+      "id": "c06",
+      "date": "2026-12-15",
+      "format": "carousel",
+      "carousel_type": "C (IQ quiz)",
+      "title": "To all hoopers... where do you cut? (3 plays)",
+      "topic": "off-ball cutting reads: denied on the wing (back cut), teammate drives baseline (slide to corner), defender trails off a screen (curl)",
+      "slides": 5,
+      "cover_frame": "frames/luka.png",
+      "frames": [
+        "luka.png"
+      ],
+      "files": [
+        "videos/2026-12-15/1.jpg",
+        "videos/2026-12-15/2.jpg",
+        "videos/2026-12-15/3.jpg",
+        "videos/2026-12-15/4.jpg",
+        "videos/2026-12-15/5.jpg"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram"
+      ],
+      "scheduled": "2026-12-15T17:30:00-05:00",
+      "status": "scheduled",
+      "metricool_id": 470184859,
+      "metricool_posts_this_month": 9,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "audio": "tiktokData.autoAddMusic true (TikTok adds a sound); instagram image post",
+      "note": "No wide game frame available, so plays are drawn court diagrams. luka2.png is too smeared for a cover. Next run is due a video.",
+      "sources": "none (technique only); cover frame from team-provided NBA footage"
     }
   ]
 }
