@@ -975,6 +975,30 @@
       "audio": "tiktokData.autoAddMusic true (TikTok adds a sound); instagram image post",
       "note": "No wide game frame available, so plays are drawn court diagrams. luka2.png is too smeared for a cover. Next run is due a video.",
       "sources": "none (technique only); cover frame from team-provided NBA footage"
+    },
+    {
+      "id": "v42",
+      "date": "2026-12-17",
+      "format": "quiz (animated plays, video)",
+      "carousel_type": null,
+      "title": "Goaltend or nah? 4 plays. Bet you miss #4",
+      "topic": "goaltending rules: block on the way up (legal), pin after glass (illegal), ball on the rim (illegal), way-short airball coming down (legal)",
+      "cover_frame": null,
+      "file": "videos/2026-12-17/goaltend_or_nah.mp4",
+      "length_s": 23.6,
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "scheduled": "2026-12-17T17:30:00-05:00",
+      "status": "scheduled",
+      "metricool_id": 473538766,
+      "metricool_posts_this_month": 10,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "audio": "original synthesized beat (numpy), 120 BPM; no voice; -14.7 LUFS",
+      "sources": "official.nba.com Rule 11 (as of Dec 17, 2026)",
+      "note": "No NBA footage used. Next run is due a carousel (last carousel type was C, so use A or B)."
     }
   ]
 }
