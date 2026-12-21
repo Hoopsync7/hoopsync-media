@@ -1030,6 +1030,42 @@
    "audio": "tiktokData.autoAddMusic true (TikTok adds a sound); instagram image post",
    "sources": "none (technique only); frames from team-provided NBA footage",
    "note": "Checklist variations used so far: position, skill level, setting, time. Next run: carousel B or C (not A)."
+  },
+  {
+   "id": "c08",
+   "date": "2026-12-21",
+   "format": "carousel",
+   "carousel_type": "B (players to study)",
+   "title": "Finish at the rim like these 4 (soft touch, power, change of pace, fakes)",
+   "topic": "finishing at the rim: Kyrie touch off glass, Giannis power finish, Luka change of pace + floater, Kobe pump fake/up-and-under",
+   "slides": 5,
+   "cover_frame": "frames/kyr.png",
+   "frames": [
+    "kyr.png",
+    "kyr2.png",
+    "gia.png",
+    "luka.png",
+    "kobe.png"
+   ],
+   "files": [
+    "videos/2026-12-21/1.jpg",
+    "videos/2026-12-21/2.jpg",
+    "videos/2026-12-21/3.jpg",
+    "videos/2026-12-21/4.jpg",
+    "videos/2026-12-21/5.jpg"
+   ],
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "scheduled": "2026-12-21T17:30:00-05:00",
+   "status": "scheduled",
+   "metricool_id": 479333942,
+   "metricool_posts_this_month": 12,
+   "hosting": "github raw (Hoopsync7/hoopsync-media)",
+   "audio": "tiktokData.autoAddMusic true (TikTok adds a sound); instagram image post",
+   "sources": "none (technique only, no stats); frames from team-provided NBA footage",
+   "note": "B variations used: levels of scoring, footwork, finishing. Next run: video allowed (last was carousel) or carousel A/C (not B). kobe.png is a celebration shot, so a Kobe action frame would help."
   }
  ]
 }
