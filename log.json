@@ -1102,6 +1102,38 @@
    "audio": "tiktokData.autoAddMusic true (TikTok adds a sound); instagram image post",
    "sources": "none (technique only, no stats); frames from team-provided NBA footage",
    "note": "A variations used: position, skill level, setting, time, player style. Left: goal (before tryouts / off-season / game day warmup). Next run: not A; video allowed (last video Dec 17)."
+  },
+  {
+   "id": "c10",
+   "date": "2026-12-24",
+   "format": "carousel",
+   "carousel_type": "C (IQ quiz)",
+   "title": "To all hoopers... which pass do you make? (3 plays)",
+   "topic": "passing reads: help comes off the corner (kick to corner, C), pick-and-roll trap (hit the roll man, A), defense shifts strong side (skip pass to weak-side wing, B)",
+   "slides": 5,
+   "cover_frame": "frames/kyr2.png",
+   "frames": [
+    "kyr2.png"
+   ],
+   "files": [
+    "videos/2026-12-24/1.jpg",
+    "videos/2026-12-24/2.jpg",
+    "videos/2026-12-24/3.jpg",
+    "videos/2026-12-24/4.jpg",
+    "videos/2026-12-24/5.jpg"
+   ],
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "scheduled": "2026-12-24T17:30:00-05:00",
+   "status": "scheduled",
+   "metricool_id": 484815928,
+   "metricool_posts_this_month": 14,
+   "hosting": "github raw (Hoopsync7/hoopsync-media)",
+   "audio": "tiktokData.autoAddMusic true (TikTok adds a sound); instagram image post",
+   "sources": "none (technique only, no stats); cover frame from team-provided NBA footage",
+   "note": "No wide game frame available, so plays are drawn court diagrams (same as Dec 15). First comment was edited once before publishing (first draft hinted at the answer key). C variations used: where do you cut, which pass. Next run: carousel A or B (not C), or a video."
   }
  ]
 }
