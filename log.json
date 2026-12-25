@@ -1134,6 +1134,30 @@
    "audio": "tiktokData.autoAddMusic true (TikTok adds a sound); instagram image post",
    "sources": "none (technique only, no stats); cover frame from team-provided NBA footage",
    "note": "No wide game frame available, so plays are drawn court diagrams (same as Dec 15). First comment was edited once before publishing (first draft hinted at the answer key). C variations used: where do you cut, which pass. Next run: carousel A or B (not C), or a video."
+  },
+  {
+   "id": "v43",
+   "date": "2026-12-25",
+   "format": "drill (video)",
+   "carousel_type": null,
+   "title": "Your free throws keep clanking (3 fixes: same routine, shoot with your legs, hold the follow-through) + 10-FT count drill",
+   "topic": "free throw consistency",
+   "cover_frame": null,
+   "file": "videos/2026-12-25/free_throw_fixes.mp4",
+   "length_s": 23.4,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "scheduled": "2026-12-25T17:30:00-05:00",
+   "status": "scheduled",
+   "metricool_id": 486026285,
+   "metricool_posts_this_month": 15,
+   "hosting": "github raw (Hoopsync7/hoopsync-media)",
+   "audio": "original synthesized beat (numpy), 120 BPM, drop on promise card, ticks on routine chips and drill tally, dings on checks; no voice; -14.4 LUFS AAC",
+   "sources": "none (technique only, no stats, no NBA footage)",
+   "note": "Video run (last 4 posts were carousels). Next run: carousel; last carousel type was C, so A or B; A left: goal (before tryouts / off-season / game day warmup)."
   }
  ]
 }
