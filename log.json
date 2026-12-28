@@ -1158,6 +1158,37 @@
    "audio": "original synthesized beat (numpy), 120 BPM, drop on promise card, ticks on routine chips and drill tally, dings on checks; no voice; -14.4 LUFS AAC",
    "sources": "none (technique only, no stats, no NBA footage)",
    "note": "Video run (last 4 posts were carousels). Next run: carousel; last carousel type was C, so A or B; A left: goal (before tryouts / off-season / game day warmup)."
+  },
+  {
+   "id": "c11",
+   "date": "2026-12-28",
+   "format": "carousel",
+   "carousel_type": "A (checklist workouts)",
+   "title": "Your workout if your goal is... tryouts soon / off-season / game day",
+   "topic": "workout by goal: tryout prep (shooting, handles, hustle, rest day before), off-season (form shots, 2-ball, bodyweight strength, rest days), game day warmup (light jog, dynamic warmup, touches, stay fresh)",
+   "slides": 4,
+   "cover_frame": "frames/gia2.png",
+   "frames": [
+    "gia2.png"
+   ],
+   "files": [
+    "videos/2026-12-28/1.jpg",
+    "videos/2026-12-28/2.jpg",
+    "videos/2026-12-28/3.jpg",
+    "videos/2026-12-28/4.jpg"
+   ],
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "scheduled": "2026-12-28T17:30:00-05:00",
+   "status": "scheduled",
+   "metricool_id": 490861786,
+   "metricool_posts_this_month": 16,
+   "hosting": "github raw (Hoopsync7/hoopsync-media)",
+   "audio": "tiktokData.autoAddMusic true (confirmed in getScheduledPosts); instagram image post",
+   "sources": "none (technique only); frame from team-provided NBA footage",
+   "note": "Checklist variations used: position, skill level, setting, time, player style, goal. A is now out of listed variations; invent new ones (e.g. by weakness, by season week) or use B/C. Next run: carousel B or C (not A); video allowed (last video Dec 25, but not required)."
   }
  ]
 }
