@@ -1189,6 +1189,42 @@
    "audio": "tiktokData.autoAddMusic true (confirmed in getScheduledPosts); instagram image post",
    "sources": "none (technique only); frame from team-provided NBA footage",
    "note": "Checklist variations used: position, skill level, setting, time, player style, goal. A is now out of listed variations; invent new ones (e.g. by weakness, by season week) or use B/C. Next run: carousel B or C (not A); video allowed (last video Dec 25, but not required)."
+  },
+  {
+   "id": "c12",
+   "date": "2026-12-29",
+   "format": "carousel",
+   "carousel_type": "B (players to study)",
+   "title": "Clutch players to study (stay calm / want the ball / get a stop / shot's off? do more)",
+   "topic": "clutch habits: Kyrie 2016 Finals G7 three over Curry (53 s left); Luka 2020 G4 OT buzzer step-back on a sprained ankle; Giannis 2021 Finals G4 block on Ayton's lob; Kobe 6-for-24 + 15 reb in 2010 Finals G7 win",
+   "slides": 5,
+   "cover_frame": "frames/kyr.png",
+   "frames": [
+    "kyr.png",
+    "kyr2.png",
+    "luka.png",
+    "gia2.png",
+    "kobe.png"
+   ],
+   "files": [
+    "videos/2026-12-29/1.jpg",
+    "videos/2026-12-29/2.jpg",
+    "videos/2026-12-29/3.jpg",
+    "videos/2026-12-29/4.jpg",
+    "videos/2026-12-29/5.jpg"
+   ],
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "scheduled": "2026-12-29T17:30:00-05:00",
+   "status": "scheduled",
+   "metricool_id": 492933510,
+   "metricool_posts_this_month": 17,
+   "hosting": "github raw (Hoopsync7/hoopsync-media)",
+   "audio": "tiktokData.autoAddMusic true (confirmed in getScheduledPosts); instagram image post",
+   "sources": "nba.com (Kyrie 2016 G7), cbssports.com (Luka 2020 G4), nba.com (Giannis 2021 G4 block), cbsnews.com (Kobe 2010 G7 line); fetched dec 29 (fetch tool served stored copies)",
+   "note": "B variation used: clutch moments. Metricool shows 16 Dec posts before this one, all ours. Next run: carousel A or C (not B); video allowed. 17 posts this month -> next run (18th) can still be scheduled only if count stays below 18 before it; at 18+ deliver files instead."
   }
  ]
 }
