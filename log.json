@@ -1257,6 +1257,38 @@
       "audio": "tiktokData.autoAddMusic true (confirmed in getScheduledPosts); instagram image post",
       "sources": "none (technique only, no stats); frame from team-provided NBA footage",
       "note": "New A variation: by weakness. Metricool shows 17 Dec posts before this one, all ours; this is the 18th and the last post of December. Next run (Jan 1): new month, so the count starts over. Not A next; B, C or a video."
+    },
+    {
+      "id": "c14",
+      "date": "2027-01-01",
+      "format": "carousel",
+      "carousel_type": "C (IQ quiz)",
+      "title": "To all hoopers... shoot, drive or pass? (3 plays)",
+      "topic": "decision reads: kick-out to open corner with defender still in the paint (SHOOT), hard closeout with empty paint (DRIVE), 2-on-1 break where the last defender steps up (PASS)",
+      "slides": 5,
+      "cover_frame": "frames/luka.png",
+      "frames": [
+        "luka.png"
+      ],
+      "files": [
+        "videos/2027-01-01/1.jpg",
+        "videos/2027-01-01/2.jpg",
+        "videos/2027-01-01/3.jpg",
+        "videos/2027-01-01/4.jpg",
+        "videos/2027-01-01/5.jpg"
+      ],
+      "platforms": [
+        "tiktok",
+        "instagram"
+      ],
+      "scheduled": "2027-01-01T17:30:00-05:00",
+      "status": "scheduled",
+      "metricool_id": 498383849,
+      "metricool_posts_this_month": 1,
+      "hosting": "github raw (Hoopsync7/hoopsync-media)",
+      "audio": "tiktokData.autoAddMusic true (confirmed in getScheduledPosts); instagram image post",
+      "sources": "none (technique only, no stats); cover frame from team-provided NBA footage",
+      "note": "No wide game frame available, so plays are drawn court diagrams (3rd time). C variations used: where do you cut, which pass, shoot/drive/pass. Metricool showed 0 Jan posts before this one; this is the 1st of January. Next run: carousel A or B (not C), or a video."
     }
   ]
 }
